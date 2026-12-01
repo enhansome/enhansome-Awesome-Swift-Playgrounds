@@ -1060,7 +1060,7 @@
                 "open_issues": 4,
                 "owner": "ochococo",
                 "repo": "Design-Patterns-In-Swift",
-                "stars": 15227,
+                "stars": 15228,
                 "topics": [
                   "computer-science",
                   "design-patterns",
@@ -3711,7 +3711,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T01:41:27.516Z",
+    "last_updated": "2026-12-01T09:08:05.498Z",
     "original_repository_info": {
       "archived": false,
       "description": "A List of Awesome Swift Playgrounds",
