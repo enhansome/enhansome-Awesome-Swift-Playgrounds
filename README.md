@@ -56,7 +56,7 @@ Apple's playgrounds distributed as zip archives have to be downloaded manually.
 *Playgrounds submitted by students for the WWDC scholarship*
 
 * Past Editions: [2025](https://github.com/wwdc/2025) ⭐ 81 | 🐛 0 | 📅 2026-11-27, [2024](https://github.com/wwdc/2024) ⭐ 6 | 🐛 0 | 📅 2026-11-27, [2023](https://github.com/wwdc/2023) ⭐ 98 | 🐛 0 | 📅 2026-11-27, [2022](https://github.com/wwdc/2022) ⭐ 160 | 🐛 0 | 📅 2026-11-27, [2021](https://github.com/wwdc/2021) ⭐ 184 | 🐛 0 | 📅 2026-11-27, [2020](https://github.com/wwdc/2020) ⭐ 215 | 🐛 0 | 📅 2026-11-27, [2019](https://github.com/wwdc/2019) ⭐ 282 | 🐛 0 | 📅 2026-11-27, [2018](https://github.com/wwdc/2018) ⭐ 265 | 🐛 0 | 📅 2026-11-27, [2017](https://github.com/wwdc/2017) ⭐ 240 | 🐛 0 | 📅 2026-11-27, [2016](https://github.com/wwdc/2016) ⭐ 82 | 🐛 0 | 📅 2026-11-27, [2015](https://github.com/wwdc/2015) ⭐ 132 | 🐛 0 | 📅 2026-11-27, [2014](https://github.com/wwdc/2014) ⭐ 184 | 🐛 0 | 📅 2026-11-27
-* Latest: [2026](https://github.com/wwdc/2026) ⭐ 45 | 🐛 0 | 📅 2026-11-27
+* Latest: [2026](https://github.com/wwdc/2026) ⭐ 46 | 🐛 0 | 📅 2026-11-27
 
 ## PlaygroundBooks
 
@@ -174,7 +174,7 @@ Apple's playgrounds distributed as zip archives have to be downloaded manually.
 
 *Algorithms and data structures implemented in Swift*
 
-* [Swift Algorithm Club](https://github.com/raywenderlich/swift-algorithm-club) ⭐ 29,040 | 🐛 62 | 🌐 Swift | 📅 2024-12-06 - Algorithms and data structures in Swift with explanations. 🌟
+* [Swift Algorithm Club](https://github.com/raywenderlich/swift-algorithm-club) ⭐ 29,041 | 🐛 62 | 🌐 Swift | 📅 2024-12-06 - Algorithms and data structures in Swift with explanations. 🌟
 * [Expressions](https://github.com/mpangburn/Expressions) ⭐ 395 | 🐛 1 | 🌐 Swift | 📅 2018-02-15 - Arithmetic and logical expressions elegantly modeled and visualized using protocol-oriented binary trees.🍁
 * [Julia Fractal Playground](https://github.com/gongzhang/julia-set-playground#julia-set-playground) ⭐ 261 | 🐛 0 | 🌐 Swift | 📅 2021-11-19 - A Swift playground that generates beautiful Julia set fractal images.
 * [Visual Binary Trees](https://github.com/akpw/VisualBinaryTrees) ⭐ 59 | 🐛 2 | 🌐 Swift | 📅 2025-09-20 - Effortless visualization of arbitrary Binary Trees, along with their pluggable traversal implementations. 🌟
@@ -321,4 +321,4 @@ Apple's playgrounds distributed as zip archives have to be downloaded manually.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
